@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ian Henrique Andrade de Oliveira | MEI - Manaus/AM</title>
+    <!-- Bootstrap 5 + Icons + Google Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --amazon-green: #1a5f3a;
+            --amazon-forest: #0e3d24;
+            --amazon-river: #2c7a5e;
+            --accent-sun: #f5a623;
+            --sand-bg: #fef8e7;
+            --dark-text: #2d3e2b;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--sand-bg);
+            color: var(--dark-text);
+            scroll-behavior: smooth;
+        }
+        .navbar {
+            background: linear-gradient(135deg, #0b3923 0%, var(--amazon-green) 100%);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            padding: 0.8rem 0;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            font-size: 1.4rem;
+        }
+        .navbar-brand, .nav-link {
+            color: white !important;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: var(--accent-sun) !important;
+            transform: translateY(-2px);
+        }
+        .hero {
+            background: linear-gradient(135deg, rgba(11,57,35,0.85), rgba(27,86,58,0.8)), url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80');
+            background-size: cover;
+            background-position: center 30%;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+            margin-top: 70px;
+        }
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            text-shadow: 2px 2px 12px rgba(0,0,0,0.4);
+        }
+        .hero .highlight {
+            color: var(--accent-sun);
+        }
+        .section-title {
+            border-left: 6px solid var(--accent-sun);
+            padding-left: 20px;
+            margin-bottom: 40px;
+            font-weight: 700;
+            color: var(--amazon-green);
+        }
+        .card-info {
+            background: white;
+            border-radius: 24px;
+            border: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            height: 100%;
+        }
+        .card-info:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 35px rgba(0,0,0,0.1);
+        }
+        .info-icon-lg {
+            font-size: 2.2rem;
+            color: var(--amazon-river);
+            margin-right: 15px;
+            min-width: 45px;
+        }
+        .info-row {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 16px 20px;
+            margin-bottom: 16px;
+            transition: 0.2s;
+            border: 1px solid rgba(0,0,0,0.03);
+            box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+        }
+        .info-row:hover {
+            background: #fef7e0;
+            border-left: 4px solid var(--accent-sun);
+        }
+        .badge-mei {
+            background-color: #f5a623;
+            color: #1a3c2a;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 30px;
+        }
+        .frase-destaque {
+            background: linear-gradient(110deg, #eaf7e6, #fff3df);
+            border-radius: 50px;
+            padding: 20px 32px;
+            font-style: italic;
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: #1a5f3a;
+            text-align: center;
+            border-left: 5px solid var(--accent-sun);
+        }
+        .artigo-card {
+            background: white;
+            border-radius: 28px;
+            padding: 1.8rem;
+            transition: all 0.25s;
+            height: 100%;
+            border-bottom: 3px solid transparent;
+        }
+        .artigo-card:hover {
+            border-bottom-color: var(--accent-sun);
+            transform: translateY(-6px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+        }
+        .artigo-icon {
+            font-size: 2.5rem;
+            color: var(--amazon-green);
+            margin-bottom: 15px;
+        }
+        .decore-item {
+            text-align: center;
+            background: white;
+            border-radius: 32px;
+            padding: 1.6rem 1rem;
+            transition: 0.2s;
+            height: 100%;
+        }
+        .decore-item i {
+            font-size: 2.8rem;
+            color: var(--amazon-river);
+            margin-bottom: 15px;
+        }
+        .decore-item:hover {
+            background: #fff7e8;
+            transform: scale(1.02);
+        }
+        .btn-sun {
+            background-color: var(--accent-sun);
+            color: #1e3a2f;
+            font-weight: 600;
+            border-radius: 40px;
+            padding: 10px 30px;
+            transition: 0.3s;
+            border: none;
+        }
+        .btn-sun:hover {
+            background-color: #e69500;
+            color: white;
+            transform: scale(1.02);
+        }
+        footer {
+            background-color: #0b3923;
+            color: #e0e7e0;
+            padding: 45px 0 25px;
+            margin-top: 70px;
+        }
+        footer a {
+            color: #f5c542;
+            text-decoration: none;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+        }
+        .capital-circle {
+            background: #f2e8d5;
+            border-radius: 60px;
+            display: inline-block;
+            padding: 8px 22px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <i class="bi bi-tree-fill me-2"></i>Ian Henrique MEI
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+                <li class="nav-item"><a class="nav-link" href="#home">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#empresa">Empresa</a></li>
+                <li class="nav-item"><a class="nav-link" href="#artigos">Artigos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#decoracoes">Decorações</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container">
+        <h1><i class="bi bi-brightness-high-fill"></i> Ian Henrique <span class="highlight">Andrade de Oliveira</span></h1>
+        <p class="lead mt-3">Microempreendedor Individual (MEI) com visão inovadora, atendendo com excelência em Manaus/AM.</p>
+        <a href="#empresa" class="btn btn-sun mt-2"><i class="bi bi-building"></i> Conheça nossa trajetória</a>
+    </div>
+</section>
+
+<!-- Frase de impacto -->
+<div class="container mt-5">
+    <div class="frase-destaque">
+        <i class="bi bi-quote me-2"></i> Empreender é plantar sonhos, regar com determinação e colher realizações. 
+        <i class="bi bi-quote ms-2"></i>
+    </div>
+</div>
+
+<!-- Seção Empresa - Dados completos -->
+<section id="empresa" class="container my-5 pt-4">
+    <div class="section-title">
+        <h2><i class="bi bi-briefcase-fill me-2"></i> Dados da Empresa</h2>
+        <p class="text-muted">Informações cadastrais oficiais e contato direto</p>
+    </div>
+    <div class="row g-4">
+        <div class="col-lg-6">
+            <div class="card-info p-4 h-100">
+                <h4><i class="bi bi-file-person-fill text-success me-2"></i> Identificação Legal</h4>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-card-text info-icon-lg"></i>
+                    <div><strong>Razão Social:</strong> 61.508.383 Ian Henrique Andrade de Oliveira</div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-upc-scan info-icon-lg"></i>
+                    <div><strong>CNPJ:</strong> 61.508.383/0001-06 <span class="text-muted">(61508383000106)</span></div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-calendar3 info-icon-lg"></i>
+                    <div><strong>Abertura:</strong> 30/06/2025 · <span class="badge bg-success bg-opacity-25 text-dark p-2">há 11 meses e 7 dias</span></div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-shield-check info-icon-lg"></i>
+                    <div><strong>Situação Cadastral:</strong> <span class="text-success fw-bold">ATIVA</span> · desde 30/06/2025</div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-bank2 info-icon-lg"></i>
+                    <div><strong>Capital Social:</strong> <span class="fw-bold">R$ 2.000,00</span> <span class="capital-circle ms-2">Matriz</span></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="card-info p-4 h-100">
+                <h4><i class="bi bi-geo-alt-fill text-danger me-2"></i> Localização & Contato</h4>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-house-door info-icon-lg"></i>
+                    <div><strong>Logradouro:</strong> Rua Citrina, 19A - Complemento: Casa<br> Bairro: Lirio do Vale, Manaus - AM, CEP 69037-830</div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-telephone-forward info-icon-lg"></i>
+                    <div><strong>Telefone / WhatsApp:</strong> <a href="tel:+5592981460515" class="text-decoration-none fw-bold">(92) 98146-0515</a> <i class="bi bi-whatsapp text-success"></i></div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-envelope-paper info-icon-lg"></i>
+                    <div><strong>E-mail:</strong> <a href="mailto:ianhenrique2007@gmail.com">ianhenrique2007@gmail.com</a></div>
+                </div>
+                <div class="info-row d-flex align-items-start">
+                    <i class="bi bi-patch-check-fill info-icon-lg text-warning"></i>
+                    <div>
+                        <span class="badge-mei"><i class="bi bi-star-fill"></i> MEI - Microempreendedor Individual</span> 
+                        <span class="ms-2 badge bg-light text-dark">Optante pelo Simples Nacional ✅</span>
+                        <div class="mt-2 small"><strong>Natureza Jurídica:</strong> Empresário (Individual) | Opção MEI: Sim | Opção Simples: Sim (30/06/2025)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-4">
+        <div class="col-12 text-center">
+            <div class="p-3 bg-white rounded-4 shadow-sm d-inline-block w-100">
+                <i class="bi bi-trophy-fill text-warning fs-2 me-2 align-middle"></i> 
+                <span class="fs-5 fw-semibold">Compromisso, transparência e inovação | Situação Regular na Junta Comercial</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Artigos & Conteúdo -->
+<section id="artigos" class="container my-5 pt-3">
+    <div class="section-title">
+        <h2><i class="bi bi-journal-bookmark-fill me-2"></i> Artigos e Empreendedorismo</h2>
+        <p>Dicas, tendências e conhecimento para MEIs e pequenos negócios</p>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-calculator-fill artigo-icon"></i>
+                <h5>Planejamento Financeiro MEI</h5>
+                <p>Como organizar as finanças, separar contas pessoais e empresariais e garantir o crescimento sustentável.</p>
+                <a href="#" class="text-decoration-none fw-semibold" style="color: var(--accent-sun);">Ler artigo →</a>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-graph-up-arrow artigo-icon"></i>
+                <h5>Estratégias para expandir o negócio</h5>
+                <p>Do MEI para Microempresa: entenda os benefícios, limites de faturamento e passos para transição.</p>
+                <a href="#" class="text-decoration-none fw-semibold" style="color: var(--accent-sun);">Ler artigo →</a>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-whatsapp artigo-icon"></i>
+                <h5>Vendas pelo WhatsApp</h5>
+                <p>Dicas para usar o app como ferramenta de relacionamento, catálogo e fidelização de clientes.</p>
+                <a href="#" class="text-decoration-none fw-semibold" style="color: var(--accent-sun);">Ler artigo →</a>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-receipt artigo-icon"></i>
+                <h5>Emissão de Nota Fiscal MEI</h5>
+                <p>Aprenda a emitir NF-e, documentos fiscais e obrigações acessórias de forma descomplicada.</p>
+                <a href="#" class="text-decoration-none fw-semibold" style="color: var(--accent-sun);">Ler artigo →</a>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-amazon artigo-icon"></i>
+                <h5>Oportunidades na Região Norte</h5>
+                <p>Manaus como polo empreendedor: incentivos fiscais, turismo e economia criativa.</p>
+                <a href="#" class="text-decoration-none fw-semibold" style="color: var(--accent-sun);">Ler artigo →</a>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="artigo-card">
+                <i class="bi bi-robot artigo-icon"></i>
+                <h5>Ferramentas digitais gratuitas</h5>
+                <p>Aplicativos para gestão, estoque e marketing que todo MEI precisa conhecer.</p>
+                <a href="#" class="text-decoration-none fw-semibold" style="color: var(--accent-sun);">Ler artigo →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Decorações e Estilo Amazônico -->
+<section id="decoracoes" class="container my-5 pt-2">
+    <div class="section-title">
+        <h2><i class="bi bi-palette-fill me-2"></i> Decorações & Inspiração Amazônica</h2>
+        <p>Ideias criativas para ambientes com alma amazônica e toque contemporâneo</p>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="decore-item">
+                <i class="bi bi-tree-fill"></i>
+                <h5>Parede Verde Viva</h5>
+                <p>Musgo, samambaias e folhagens tropicais trazem frescor e conexão com a natureza.</p>
+                <span class="badge bg-warning bg-opacity-25 text-dark">#Biofilia</span>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="decore-item">
+                <i class="bi bi-basket-fill"></i>
+                <h5>Cestaria Indígena</h5>
+                <p>Peças artesanais em fibras naturais (arumã, tucum) como luminárias ou nichos.</p>
+                <span class="badge bg-warning bg-opacity-25 text-dark">#ArteRegional</span>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="decore-item">
+                <i class="bi bi-palette2"></i>
+                <h5>Cores da Floresta</h5>
+                <p>Terracota, verde musgo, azul rio e tons de argila: paleta única e acolhedora.</p>
+                <span class="badge bg-warning bg-opacity-25 text-dark">#EstiloAmazonico</span>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="decore-item">
+                <i class="bi bi-cup-straw"></i>
+                <h5>Materiais Naturais</h5>
+                <p>Madeira de demolição, fibras, cerâmica artesanal e objetos de barro.</p>
+                <span class="badge bg-warning bg-opacity-25 text-dark">#Sustentabilidade</span>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="decore-item">
+                <i class="bi bi-lamp-fill"></i>
+                <h5>Iluminação com Juta</h5>
+                <p>Luminárias rústicas de fibra natural criam clima aconchegante e difuso.</p>
+                <span class="badge bg-warning bg-opacity-25 text-dark">#IluminaçãoAfetiva</span>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="decore-item">
+                <i class="bi bi-flower2"></i>
+                <h5>Jardins Suspensos</h5>
+                <p>Vasos pendurados com samambaias e guaimbês para ambientes internos.</p>
+                <span class="badge bg-warning bg-opacity-25 text-dark">#UrbanJungle</span>
+            </div>
+        </div>
+    </div>
+    <div class="mt-5 text-center">
+        <div class="frase-destaque" style="background: #e1f0e6;">
+            <i class="bi bi-heart-fill text-danger me-1"></i> “Transforme cada espaço com a energia da Amazônia: simplicidade, cor e vida.”
+        </div>
+    </div>
+</section>
+
+<!-- Seção de Contato e Mapa simbólico -->
+<section id="contato" class="container my-5">
+    <div class="row align-items-center bg-white rounded-4 shadow-lg p-4 p-lg-5">
+        <div class="col-md-7">
+            <h3><i class="bi bi-chat-dots-fill text-success"></i> Fale com o empreendedor</h3>
+            <p class="mt-2">Atendimento rápido e personalizado. Estamos prontos para esclarecer dúvidas, parcerias ou solicitar serviços.</p>
+            <ul class="list-unstyled">
+                <li class="mb-3"><i class="bi bi-whatsapp fs-5 text-success me-3"></i> <strong>WhatsApp:</strong> (92) 98146-0515</li>
+                <li class="mb-3"><i class="bi bi-envelope-fill fs-5 me-3"></i> <strong>E-mail:</strong> ianhenrique2007@gmail.com</li>
+                <li class="mb-3"><i class="bi bi-clock-history fs-5 me-3"></i> <strong>Horário comercial:</strong> Seg-Sex, 9h - 18h</li>
+                <li><i class="bi bi-geo-alt-fill fs-5 me-3 text-danger"></i> <strong>Endereço:</strong> Rua Citrina, 19A, Lirio do Vale, Manaus/AM - CEP 69037-830</li>
+            </ul>
+            <a href="https://wa.me/5592981460515" target="_blank" class="btn btn-sun mt-2"><i class="bi bi-whatsapp"></i> Iniciar conversa</a>
+        </div>
+        <div class="col-md-5 text-center mt-4 mt-md-0">
+            <i class="bi bi-geo-alt-fill" style="font-size: 5rem; color: var(--amazon-green);"></i>
+            <p class="fw-bold mt-2">Lirio do Vale, Manaus - AM</p>
+            <div class="small bg-light p-2 rounded-pill">Referência: próximo a Av. das Torres</div>
+            <a href="https://maps.google.com/?q=Rua+Citrina,+19A,+Manaus+AM" target="_blank" class="btn btn-outline-success btn-sm rounded-pill mt-3"><i class="bi bi-map"></i> Ver no mapa</a>
+        </div>
+    </div>
+</section>
+
+<!-- Rodapé completo -->
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-5 mb-4">
+                <h5><i class="bi bi-briefcase-fill me-2"></i> Ian Henrique Andrade de Oliveira</h5>
+                <p>Microempreendedor Individual (MEI) com atuação em Manaus/AM. Compromisso com a qualidade, transparência e desenvolvimento local.</p>
+                <p><i class="bi bi-cnpj"></i> CNPJ: 61.508.383/0001-06 | MEI | Simples Nacional</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5><i class="bi bi-link-45deg"></i> Navegação rápida</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#home" class="text-light-emphasis text-decoration-none">→ Início</a></li>
+                    <li><a href="#empresa" class="text-light-emphasis text-decoration-none">→ Dados da empresa</a></li>
+                    <li><a href="#artigos" class="text-light-emphasis text-decoration-none">→ Artigos</a></li>
+                    <li><a href="#decoracoes" class="text-light-emphasis text-decoration-none">→ Decorações</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3 mb-4">
+                <h5><i class="bi bi-headset"></i> Contato rápido</h5>
+                <p><i class="bi bi-telephone-fill"></i> (92) 98146-0515<br>
+                <i class="bi bi-envelope"></i> ianhenrique2007@gmail.com<br>
+                <i class="bi bi-whatsapp"></i> WhatsApp disponível</p>
+                <div class="mt-2">
+                    <i class="bi bi-instagram fs-5 me-3"></i>
+                    <i class="bi bi-facebook fs-5 me-3"></i>
+                    <i class="bi bi-linkedin fs-5"></i>
+                </div>
+            </div>
+        </div>
+        <hr class="bg-secondary">
+        <div class="text-center small">
+            © 2026 Ian Henrique Andrade de Oliveira - MEI | Situação Cadastral ATIVA | Todos os direitos reservados.<br>
+            Site institucional com informações oficiais da empresa. Empreendedorismo, credibilidade e ética.
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
